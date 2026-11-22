@@ -1,0 +1,165 @@
+site_name: Waybranch
+site_description: >-
+  Deterministic branching maps for Unity. Generate route maps, overworld webs, and
+  chapter gates from rules, traverse and save them, and present them without writing
+  rendering code.
+site_url: https://lamplightstudiogames.com/docs/waybranch/
+# Defaults log these at INFO, which --strict does not fail on: a page dropped from the
+# nav or a broken #anchor would pass a green strict build. Promoted to warnings so the
+# build actually enforces what it appears to.
+validation:
+  nav:
+    omitted_files: warn
+    not_found: warn
+  links:
+    not_found: warn
+    anchors: warn
+    unrecognized_links: warn
+
+repo_url: https://github.com/LamplightStudioGames/Waybranch-Docs
+repo_name: Waybranch-Docs
+edit_uri: edit/main/docs/
+copyright: Copyright &copy; 2026 Fernando Silva da Luz (Lamplight Studio)
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+    - content.tooltips
+  palette:
+    # Slate Nocturne is the shipped default style, so the docs default to dark too.
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: cyan
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+  icon:
+    repo: fontawesome/brands/github
+    admonition:
+      tip: material/rocket-launch
+      warning: material/alert-outline
+
+plugins:
+  - search:
+      separator: '[\s\-\.\_]+'
+  - glightbox:
+      touchNavigation: true
+      loop: false
+      zoomable: true
+      draggable: true
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.smartsymbols
+
+extra_css:
+  - assets/css/extra.css
+
+extra_javascript:
+  - assets/js/api-filter.js
+  - assets/js/studio-video.js
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/LamplightStudioGames/Waybranch-Docs
+      name: Waybranch docs on GitHub
+    - icon: fontawesome/brands/youtube
+      link: https://www.youtube.com/@LamplightStudioGames
+      name: Lamplight Studio on YouTube
+    - icon: fontawesome/solid/envelope
+      link: mailto:contact@lamplightstudiogames.com
+      name: Support email
+
+nav:
+  - Home: index.md
+  - Tutorials:
+      - 1. Install and run the samples: tutorials/install-and-samples.md
+      - "2. Experience Studio: preview, apply, and create a demo": tutorials/experience-studio.md
+      - 3. Generate a map in Map Studio: tutorials/generate-a-map.md
+      - 4. Create a playable map in one click: tutorials/create-a-playable-map.md
+      - 5. Add a map to your scene: tutorials/add-a-map-to-your-scene.md
+      - 6. Restyle your map: tutorials/restyle-your-map.md
+  - How-to:
+      - Create node types: how-to/create-node-types.md
+      - Write map rules: how-to/write-map-rules.md
+      - Author a map by hand: how-to/author-by-hand.md
+      - Shape and colour nodes: how-to/style-nodes.md
+      - Emphasise node states: how-to/style-node-states.md
+      - Style edges and the backdrop: how-to/style-edges-and-backdrop.md
+      - Use your own node art: how-to/use-your-own-node-art.md
+      - Place the map on screen: how-to/place-the-map-on-screen.md
+      - Control what the player can see: how-to/reveal-and-fog.md
+      - Drive traversal from code: how-to/drive-traversal-from-code.md
+      - Route content to nodes: how-to/route-content-to-nodes.md
+      - Save and load progress: how-to/save-and-load.md
+      - Input, focus, and camera framing: how-to/input-and-navigation.md
+      - Troubleshooting: how-to/troubleshooting.md
+  - Explanation:
+      - Core concepts: explanation/architecture.md
+      - Determinism, seeds, and fingerprints: explanation/determinism.md
+      - Style, theme, and the presenter boundary: explanation/style-and-theme.md
+  - API reference:
+      - Overview: reference/index.md
+      - Host and content routing: reference/host-and-content-routing.md
+      - Getting a map: reference/getting-a-map.md
+      - Traversal and progression: reference/traversal-and-progression.md
+      - Authoring assets: reference/authoring-assets.md
+      - Styling and appearance: reference/styling-and-appearance.md
+      - Presentation and views: reference/presentation-and-views.md
+      - Framing, input and navigation: reference/framing-input-and-navigation.md
+      - Rules and constraints: reference/rules-and-constraints.md
+      - Graph, layout and geometry: reference/graph-layout-and-geometry.md
+      - Saving and migration: reference/saving-and-migration.md
+      - Editor tools: reference/editor-tools.md
+      - Determinism and diagnostics: reference/determinism-and-diagnostics.md
+      - Other: reference/other.md
+      - Documentation coverage: reference/coverage.md
+  - Validation results: validation-results.md
