@@ -136,22 +136,20 @@ player did and leaves those decisions to your code.
 
 | Item | Detail |
 | --- | --- |
-| Unity | 2022.3.62f1 serialization baseline; current Experience Studio validation in 6000.3.25f1 |
-| Required package | uGUI (`com.unity.ugui`), present in standard Unity projects |
-| Optional package | `com.unity.inputsystem`, which compiles the typed input bridge in |
+| Unity | Verified on **Unity 6000.3 LTS (`6000.3.25f1`)** and **Unity 6000.6 (`6000.6.7f1`)** (including Domain Reload disabled), plus clean import, EditMode tests, and IL2CPP player build on **Unity `6000.4.5f1`** |
+| Required package | uGUI (`com.unity.ugui`), declared automatically in `Waybranch-1.0.0.unitypackage` |
+| Optional package | `com.unity.inputsystem` (compiles the typed input bridge in); URP for the optional URP demo scenes |
 | Experience Studio backends | Canvas, World2D, World3D, and UI Toolkit |
-| Render pipeline | Built-in is the verified baseline; URP and HDRP are pending current Experience Studio verification |
+| Render pipelines | **Built-in** and **URP** (`17.3.0` / `17.6.0`) verified in clean buyer-import projects |
 | Dependencies | No paid dependency, no DLL, no DRM, no telemetry, no network service |
 
 !!! note "Validation scope"
-    The current Unity 6000.3.25f1 task passed 597 EditMode cases (two Windows-only cases
-    ignored on Linux) and 28 PlayMode cases. The native Studio walkthrough demonstrates
-    editing, applying, and changing the presentation backend. Broader version, platform,
-    hardware-input, and pipeline coverage remains pending. Waybranch.Core retains its
-    Unity 2022.3 compatibility contract. The UI Toolkit
-    Experience Studio backend is compiled and registered only with `UNITY_6000_3_OR_NEWER`.
-    The evidence and pending list ship in the package, at
-    `Assets/Waybranch/Documentation/Compatibility-and-Release.md`.
+    Clean buyer-import validation for Waybranch 1.0.0 passed across Unity `6000.3.25f1` and
+    `6000.6.7f1` (Built-in and URP, including Domain Reload disabled) with 0 errors, 0 warnings,
+    and 0 exceptions, plus clean import, EditMode smoke tests, and IL2CPP Linux player build on
+    `6000.4.5f1`. Detailed validation artifacts ship in the package at
+    `Assets/Waybranch/Documentation/Compatibility-and-Release.md` and on the
+    [Validation results](validation-results.md) page.
 
 !!! info "Documentation only"
     This site documents Waybranch. The product source is not published here.

@@ -70,10 +70,9 @@ separate on purpose, and the separation is enforced by tests rather than convent
 
 ## Requirements
 
-- Unity **2022.3.62f1** is the verified editor baseline. Waybranch.Core remains compatible with
-  Unity 2022.3; the UI Toolkit Experience Studio backend is version guarded for Unity 6.3.
-- Built-in is the verified render pipeline baseline. URP and HDRP remain supported targets to
-  verify for the current Experience Studio presentation set.
+- **Verified Unity versions:** **Unity 6000.3 LTS (`6000.3.25f1`)** and **Unity 6000.6 (`6000.6.7f1`)** with **Built-in** and **URP** (`17.3.0` / `17.6.0`), including **Domain Reload disabled** (`0` compiler errors, `0` warnings, `0` exceptions in clean buyer-import validation). Clean import, EditMode tests, and IL2CPP Linux player build are also validated on **Unity `6000.4.5f1`**.
+- **Required Unity package:** `com.unity.ugui` (declared automatically inside `Waybranch-1.0.0.unitypackage` via `packagemanagermanifest`; optional URP demos require URP; `com.unity.inputsystem` is optional).
+- `Waybranch.Core` is engine-free (`noEngineReferences: true`) with no third-party dependencies, no DRM, no telemetry, and no online activation.
 
 Core generated visuals use a signed-distance-field shader and procedural geometry, so they stay
 crisp at any zoom. Experience examples may also include authored sprites and prefabs that you can
